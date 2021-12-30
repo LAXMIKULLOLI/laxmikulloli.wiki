@@ -1,2 +1,6 @@
-NAME|   ADDRESS|    HOBBIES|  OTHERS|  PHOTO| 
-|----------|----------------|--------------------------------|-----------------|
+|SR.NO|NAME|ADDRESS|HOBBIES|PHOTO|
+|-----|----|-------|-------|-----|
+|1|SRINIDHI|HUBLI|READING|
+|2|PRAKRUTI|TUMKUR|SINGING|
+|3|SANTOSH|GOKAK|WRITING|
+|4|MALLIKARJUN|GADAG|EXERCISING|
